@@ -8,7 +8,7 @@ export const deleteCard = (cardElement) => {
 
 const getTemplate = () => {
   return document
-    .getElementById("card-template")
+    .querySelector("#card-template")
     .content.querySelector(".card")
     .cloneNode(true);
 };
@@ -35,7 +35,7 @@ export const createCardElement = (
   }
 
   if (onPreviewPicture) {
-    cardImage.addEventListener("click", () => onPreviewPicture({name: data.name, link: data.link}));
+    cardImage.addEventListener("click", () => onPreviewPicture({ name: data.name, link: data.link }));
   }
 
   return cardElement;
